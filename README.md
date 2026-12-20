@@ -20,18 +20,18 @@ Some parts of the RunningHub integration flow in this project were implemented w
 
 ## 项目结构 / Project Structure
 
-- `../zhuang-ai-plugin/` — Photoshop UXP 插件源文件 / Photoshop UXP plugin source files
-- `../mini/` — ZHUANG-AI mini 手机端 Web / PWA 源文件 / mobile Web / PWA source files
-- `./docs/` — GitHub Pages 官网与教程 / website and tutorials for GitHub Pages
-- `./dist/` — 发布包与下载文件 / release packages and downloadable files
-- `./ZHUANG-AI 1.4.1/` — Photoshop 插件发布目录 / Photoshop plugin release folder
-- `./ZHUANG-AI 1.4.1.zip` — Photoshop 插件发布压缩包 / Photoshop plugin release ZIP
+- [`zhuang-ai-plugin/`](zhuang-ai-plugin/) — Photoshop UXP 插件源文件 / Photoshop UXP plugin source files
+- [`mini/`](mini/) — ZHUANG-AI mini 手机端 Web / PWA 源文件 / mobile Web / PWA source files
+- [`docs/`](docs/) — GitHub Pages 官网与教程 / website and tutorials for GitHub Pages
+- [`dist/`](dist/) — 发布包与下载文件 / release packages and downloadable files
+- [`ZHUANG-AI 1.4.1/`](ZHUANG-AI%201.4.1/) — Photoshop 插件发布目录 / Photoshop plugin release folder
+- [`ZHUANG-AI 1.4.1.zip`](ZHUANG-AI%201.4.1.zip) — Photoshop 插件发布压缩包 / Photoshop plugin release ZIP
 
 如果只想安装到 Photoshop `Plug-ins` 目录，推荐使用干净的拖拽安装包：
 
 For direct installation into Photoshop `Plug-ins`, use the clean drag-and-drop package:
 
-- `dist/ZHUANG-AI-PS-Plugins.zip`
+- [`dist/ZHUANG-AI-PS-Plugins.zip`](dist/ZHUANG-AI-PS-Plugins.zip)
 
 解压后把整个 `ZHUANG-AI-PS-Plugins` 文件夹拖入或复制到 Photoshop 的 `Plug-ins` 目录。
 
@@ -65,8 +65,8 @@ Released mobile Web / PWA app with main image upload, reference images, prompt p
 
 - 在线入口 / Live app: https://gqetugts-boop.github.io/ZHUANG-AI-Retouch/mini/
 - 打包下载 / Packages:
-  - `dist/ZHUANG-AI-mini.zip`
-  - `dist/ZHUANG-AI-mini-PWA.zip`
+  - [`dist/ZHUANG-AI-mini.zip`](dist/ZHUANG-AI-mini.zip)
+  - [`dist/ZHUANG-AI-mini-PWA.zip`](dist/ZHUANG-AI-mini-PWA.zip)
 
 ### ZHUANG-AI pro
 
@@ -158,7 +158,7 @@ The release package is also included in this repository:
 ## 使用教程 / Tutorial
 
 - 官网教程 / Website tutorial: https://gqetugts-boop.github.io/ZHUANG-AI-Retouch/tutorial.html
-- 本地教程 / Local tutorial: `ZHUANG-AI 1.4.1/使用教程.html`
+- 本地教程 / Local tutorial: [`ZHUANG-AI 1.4.1/使用教程.html`](ZHUANG-AI%201.4.1/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B.html)
 
 ## 版本 / Version
 
